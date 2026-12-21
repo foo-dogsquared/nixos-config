@@ -222,10 +222,10 @@
     };
     "sourcegraph-for-firefox" = buildFirefoxXpiAddon {
       pname = "sourcegraph-for-firefox";
-      version = "23.4.14.1343";
+      version = "26.11.18.1224";
       addonId = "sourcegraph-for-firefox@sourcegraph.com";
-      url = "https://addons.mozilla.org/firefox/downloads/file/4097469/sourcegraph_for_firefox-23.4.14.1343.xpi";
-      sha256 = "fa02236d75a82a7c47dabd0272b77dd9a74e8069563415a7b8b2b9d37c36d20b";
+      url = "https://addons.mozilla.org/firefox/downloads/file/5271547/sourcegraph_for_firefox-26.11.18.1224.xpi";
+      sha256 = "2216ca235a460aa7a640844f7ae0abb25b879ef8371cbb3af536486416e6c4d5";
       meta = with lib;
       {
         description = "Adds code intelligence to GitHub, GitLab, Bitbucket Server, and Phabricator: hovers, definitions, references. Supports 20+ languages.";
